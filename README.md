@@ -26,7 +26,7 @@
       <td style="padding:10px; border:1px solid #555;">Leader</td>
     </tr>
     <tr>
-      <td style="padding:10px; border:1px solid #555;"><b>SWATHI M T</b></td>
+      <td style="padding:10px; border:1px solid #555;"><b>SWATHI M </b></td>
       <td style="padding:10px; border:1px solid #555;">7264E42D4F180D9AEE640176C381D3BE</td>
       <td style="padding:10px; border:1px solid #555;">Member</td>
     </tr>
